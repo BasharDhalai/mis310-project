@@ -46,7 +46,7 @@ nav {
 	gap: 20px;
 }
 
-@media (max-width: 393px) {
+@media (max-width: 600px) {
     nav {
         flex-direction: column;
     }
