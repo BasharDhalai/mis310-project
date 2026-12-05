@@ -44,6 +44,10 @@ img {
 nav {
     display: flex;
 	gap: 20px;
+	list-style-type: none;
+	padding: 0;
+	justify-content: center;
+	margin-bottom: 30px;
 }
 
 @media (max-width: 600px) {
