@@ -2,7 +2,9 @@ body {
 	background-color: black;
 	color:white;
 	font-family: Arial, sans-serif;
-	margin: 30px;
+	margin: 30px auto;
+	max-width:800px;
+	padding: 20px;
 }
 h1{
 	font-size: 50px;
