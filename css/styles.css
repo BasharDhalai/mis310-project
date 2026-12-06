@@ -93,7 +93,7 @@ nav {
 nav a {
     display: block;
     background-color: lightgray;
-    padding: 5px 5px;
+    padding: 10px 20px;
     border-radius: 5px;
     text-decoration: none;
     color: black;
