@@ -27,7 +27,7 @@ h2 {
 
 h3{
 	font-size:  23px;
-	margin-top: 35px;
+	margin-top: 10px;
 	margin-bottom: 15px;
 }
 
@@ -58,7 +58,7 @@ nav ul {
 	list-style-type: none;
 	padding: 0;
 	justify-content: center;
-	margin-bottom: 30px;
+	margin:0;
 }
 
 @media (max-width: 600px) {
@@ -77,9 +77,9 @@ iframe {
 	gap: 20px;
 }
 .news-card {
-    padding: 15px;
+    padding: 20px;
     border: 1px solid gray;
-    border-radius: 5px;
+    border-radius: 10px;
 }
 iframe {
     max-width: 100%;
