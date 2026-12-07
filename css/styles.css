@@ -148,3 +148,7 @@ nav a:hover {
 .Releases p {
 	font-size: 16px;
 }
+.Releases img {
+    width: 250px;
+    height: 250px;
+  
