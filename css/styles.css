@@ -143,10 +143,15 @@ nav a:hover {
 
 .Releases h2 {
 	font-size: 20px;	
-
+	font-size: 22px;
+    margin-bottom: 10px;
+    border-bottom: none;
 }
 .Releases p {
 	font-size: 16px;
+	font-family: "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    margin: 5px;
 }
 .Releases img {
     width: 250px;
@@ -155,3 +160,5 @@ nav a:hover {
 .releases-title {
     font-family: Georgia, serif;
 }
+
+
