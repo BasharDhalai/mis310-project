@@ -128,3 +128,23 @@ nav a:hover {
     margin-top: 0;
     border-bottom: none;
 }
+
+.Releases {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 20px;
+	gap: 20px;
+	text-align: center;
+	padding: 20px
+}
+.Releases img {
+	width: 300px;		
+}
+
+.Releases h2 {
+	font-size: 20px;	
+
+}
+.Releases p {
+	font-size: 16px;
+}
