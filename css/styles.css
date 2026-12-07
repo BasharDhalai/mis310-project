@@ -154,7 +154,9 @@ nav a:hover {
 	font-size: 20px;
 	font-family: Arial, sans-serif;
     font-size: 16px;
-    padding: 5;
+    margin: 2px 0;
+	padding: 5;
+	line-height: 1.2;
 }
 .Releases img {
     width: 250px;
